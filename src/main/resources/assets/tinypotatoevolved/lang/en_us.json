@@ -1,0 +1,18 @@
+{
+  "block.tinypotatoevolved.compressed_tiny_potato_1": "Compressed Tiny Potato",
+  "block.tinypotatoevolved.compressed_tiny_potato_2": "Double Compressed Tiny Potato",
+  "block.tinypotatoevolved.compressed_tiny_potato_3": "Triple Compressed Tiny Potato",
+  "block.tinypotatoevolved.compressed_tiny_potato_4": "Quadruple Compressed Tiny Potato",
+  "block.tinypotatoevolved.compressed_tiny_potato_5": "Quintuple Compressed Tiny Potato",
+  "block.tinypotatoevolved.compressed_tiny_potato_6": "Sextuple Compressed Tiny Potato",
+  "block.tinypotatoevolved.compressed_tiny_potato_7": "Septuple Compressed Tiny Potato",
+  "block.tinypotatoevolved.compressed_tiny_potato_8": "Galactic Potato",
+
+  "block.tinypotatoevolved.compressed_tiny_potato.tooltip": "Contains %s tiny potatoes",
+
+  "advancement.tinypotatoevolved.galactic_potato.title": "Galactic Potato",
+  "advancement.tinypotatoevolved.galactic_potato.description": "Compress a tiny potato eight times over into a cosmic spud of unimaginable density",
+
+  "chat.tinypotatoevolved.that_is_my_son": "Don't talk to me or my son ever again",
+  "chat.tinypotatoevolved.that_is_my_father": "Don't talk to me or my father ever again"
+}

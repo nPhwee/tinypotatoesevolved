@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["ppp", "ppp", "ppp"],
+  "key": {
+    "p": { "item": "tinypotatoevolved:compressed_tiny_potato_1" }
+  },
+  "result": { "item": "tinypotatoevolved:compressed_tiny_potato_2" }
+}

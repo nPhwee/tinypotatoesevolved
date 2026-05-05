@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+modId = "tinypotatoevolved"
+version = "1.0.0"
+displayName = "Tiny Potato Evolved"
+logoFile="modtar.png"
+description = '''
+Compress Tiny Potato after Tiny Potato to make even bigger potatoes!
+
+Original concept from quat's Botania Tweaks mod, which is in 1.12.2
+'''
+
+[[dependencies.tinypotatoevolved]]
+    modId = "forge"
+    mandatory = true
+    versionRange = "[47,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.tinypotatoevolved]]
+    modId = "minecraft"
+    mandatory = true
+    versionRange = "[1.20.1,1.21)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.tinypotatoevolved]]
+    modId = "botania"
+    mandatory = true
+    versionRange = "[1.20.1-441,)"
+    ordering = "AFTER"
+    side = "BOTH"

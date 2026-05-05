@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "tinypotatoevolved:block/compressed_tiny_potato_7" },
+    "facing=east":  { "model": "tinypotatoevolved:block/compressed_tiny_potato_7", "y": 90 },
+    "facing=south": { "model": "tinypotatoevolved:block/compressed_tiny_potato_7", "y": 180 },
+    "facing=west":  { "model": "tinypotatoevolved:block/compressed_tiny_potato_7", "y": 270 }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "tinypotatoevolved:compressed_tiny_potato_8"
+    },
+    "title": {
+      "translate": "advancement.spudtastic.galactic_potato.title"
+    },
+    "description": {
+      "translate": "advancement.spudtastic.galactic_potato.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "parent": "botania:main/tiny_potato_pet",
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tinypotatoevolved:compressed_tiny_potato_8"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1500
+  }
+}
